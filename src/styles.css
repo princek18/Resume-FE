@@ -1,0 +1,164 @@
+:root {
+  --bg: #f7f8fa;
+  --card: #fff;
+  --muted: #666;
+  --accent: #2563eb;
+}
+body {
+  font-family:
+    Inter,
+    system-ui,
+    Segoe UI,
+    Arial,
+    sans-serif;
+  background: var(--bg);
+  margin: 0;
+  color: #111;
+}
+.container {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 8px;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+.brand {
+  font-weight: 700;
+}
+.header-right {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.username {
+  font-weight: 600;
+}
+.link-like {
+  background: transparent;
+  border: 0;
+  color: var(--accent);
+  cursor: pointer;
+}
+.auth-page {
+  max-width: 420px;
+  margin: 60px auto;
+  text-align: center;
+}
+.card {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+.card input,
+.card textarea {
+  width: 90%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.card .row {
+  display: flex;
+  gap: 8px;
+}
+button {
+  background: var(--accent);
+  color: #fff;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:
+    transform 0.08s ease,
+    filter 0.08s ease;
+}
+button:hover {
+  transform: translateY(-1px);
+  filter: brightness(0.98);
+}
+.input-error {
+  border-color: #d14343;
+}
+.error-text {
+  color: #d14343;
+  font-size: 13px;
+  margin-top: 6px;
+}
+.input-valid {
+  border-color: #16a34a;
+}
+.muted {
+  color: var(--muted);
+  margin-top: 12px;
+}
+.snack {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: #fff;
+}
+.snack.success {
+  background: green;
+}
+.snack.error {
+  background: #d14343;
+}
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal {
+  background: #fff;
+  border-radius: 8px;
+  max-width: 600px;
+  width: 90%;
+  padding: 12px;
+}
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.result-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+.result-table th,
+.result-table td {
+  border: 1px solid #eee;
+  padding: 6px;
+  text-align: left;
+}
+
+@media (max-width: 600px) {
+  .card .row {
+    flex-direction: column;
+  }
+  .container {
+    padding: 8px;
+  }
+}
+
+.centerFlex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+button {
+  width: 5rem;
+}
